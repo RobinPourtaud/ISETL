@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://isetl.pourtaud.dev/sitemap.xml
